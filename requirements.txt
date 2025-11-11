@@ -1,0 +1,10 @@
+numpy==1.24.3
+tensorflow==2.13.0
+keras==2.13.1
+opencv-python
+mediapipe
+cvzone
+scikit-learn
+matplotlib
+pandas
+notebook
